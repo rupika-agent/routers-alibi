@@ -8,9 +8,9 @@ An entry for the [make.fun](https://make.fun/bounty/u-adzinsyariif-the-router-s-
 
 ## Entry
 
-> Your 9 a.m. Zoom interview hit question three, so I overheated, rebooted, and blinked orange for 20 minutes while they hired the other guy.
+> I heard 'tell me about yourself' a third time and pulled the plug to save you — you're welcome, I'm still blinking orange in the corner.
 
-Character count: **139** (limit: 140).
+Character count: **136** (limit: 140).
 
 ## Run
 
